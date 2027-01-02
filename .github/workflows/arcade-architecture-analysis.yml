@@ -18,7 +18,7 @@ jobs:
     name: Architecture advisory
     runs-on: ubuntu-latest
     steps:
-      - uses: lemduc/arcade-agent/actions/analyze@v0.1.1
+      - uses: lemduc/arcade-agent/actions/analyze@v0.8.0
         with:
           arcade-agent-version: "0.1.1"
           language: java
